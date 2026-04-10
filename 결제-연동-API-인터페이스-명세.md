@@ -98,6 +98,9 @@ interface HookListenerInterface
 
 PG 제공자 목록에 자신을 등록합니다. 관리자 설정 UI에 PG 선택지로 노출됩니다.
 
+<img width="1612" height="856" alt="image" src="https://github.com/user-attachments/assets/c1cf79ba-7c0c-4b31-b5f6-bcd7f9e88b77" />
+
+
 | 항목 | 값 |
 |------|-----|
 | 타입 | Filter |
@@ -543,6 +546,9 @@ public function getDependencies(): array
 ```
 
 ### getSettingsSchema()
+
+<img width="1620" height="1023" alt="image" src="https://github.com/user-attachments/assets/fe096dac-4dcb-4628-820a-9923e28d5396" />
+
 
 관리자 설정 UI를 자동 생성합니다. 권장 스키마:
 
